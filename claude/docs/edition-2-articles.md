@@ -24,10 +24,20 @@ questions. The summary table also lives in `content-roadmap.md`.
   distributions, a security method, the ecosystem, interviews with market players, "high
   service levels with modest resources" (`home_fr.html`). Never announce chapters or
   content of edition 2 that the author has not confirmed.
-- **Drafts stay in `content/drafts/`** until the author has reviewed them: the articles
-  speak in his first person and must match his experience. Publishing = moving the file
-  to `content/fr/`, setting `:date:`/`:modified:` to the publication day, building and
-  checking.
+- **Drafts stay in `content/drafts/`** (`<slug>.rst`) until the author has reviewed them:
+  the articles speak in his first person and must match his experience. Publishing =
+  moving the file to `content/fr/`, setting `:date:`/`:modified:` to the publication day
+  (the dates of articles 4 to 9 are provisional), building and checking.
+- **Review markers.** Each draft opens with a comment (brief, illustration, links to add
+  later) and holds `.. TODO(author):` comments where the author's story or a fact check
+  is needed. Comments are not rendered, but read them all before publishing.
+- **Links only point backwards.** A draft links only to articles published before it in
+  the schedule (article 4 is never linked from 5 to 9, since J may come after them), so
+  each one can be published without broken links. The top comment of a draft lists the
+  links to add to it once later articles are out.
+- **Illustrations.** Until the illustrator provides one per article, the drafts reuse
+  the existing ones (`logo-kubernetes.webp`, `logo-operator.webp`,
+  `logo-multicluster.webp`).
 
 ## Publication schedule
 
@@ -37,14 +47,14 @@ the release day of edition 2, to be set by the author.
 | # | Date | Working title | Slug | Kind | Status |
 | - | ---- | ------------- | ---- | ---- | ------ |
 | 1 | 2027-01-12 | Fin d'ingress-nginx : pourquoi et comment migrer vers Gateway API | `ingress-nginx-vers-gateway-api` | search | drafted, waiting for review |
-| 2 | 2027-01-26 | Vous n'avez peut-être pas besoin de Kubernetes | `avez-vous-besoin-de-kubernetes` | opinion | brief |
-| 3 | 2027-02-09 | De PodSecurityPolicy à Pod Security Admission : retour d'expérience | `pod-security-admission` | search + experience | brief, needs the author's story |
-| 4 | J | Nouveautés Kubernetes : ce qui a changé depuis la première édition | `nouveautes-kubernetes` | launch | brief, needs edition 2 contents |
-| 5 | J + 2 weeks | Platform engineering : votre plateforme Kubernetes est un produit | `platform-engineering-kubernetes` | opinion + search | brief |
-| 6 | J + 4 weeks | Kubernetes et cloud souverain : des clusters portables face au Cloud Act | `kubernetes-cloud-souverain` | decision makers | brief |
-| 7 | J + 6 weeks | Combien coûte vraiment Kubernetes ? | `cout-kubernetes` | decision makers | brief |
-| 8 | J + 8 weeks | Mettre à jour Kubernetes trois fois par an : la méthode | `mise-a-jour-kubernetes` | search + experience | brief |
-| 9 | J + 10 weeks | Les erreurs Kubernetes que je vois en production | `erreurs-kubernetes-production` | opinion | brief, needs the author's cases |
+| 2 | 2027-01-26 | Vous n'avez peut-être pas besoin de Kubernetes | `avez-vous-besoin-de-kubernetes` | opinion | drafted, to review (add field stories) |
+| 3 | 2027-02-09 | De PodSecurityPolicy à Pod Security Admission : retour d'expérience | `pod-security-admission` | search + experience | drafted, needs the author's story |
+| 4 | J | Nouveautés Kubernetes : ce qui a changé depuis la première édition | `nouveautes-kubernetes` | launch | drafted, needs edition 2 contents |
+| 5 | J + 2 weeks | Platform engineering : votre plateforme Kubernetes est un produit | `platform-engineering-kubernetes` | opinion + search | drafted, to review |
+| 6 | J + 4 weeks | Kubernetes et cloud souverain : des clusters portables face au Cloud Act | `kubernetes-cloud-souverain` | decision makers | drafted, facts to verify |
+| 7 | J + 6 weeks | Le vrai coût de Kubernetes : ce que vous payez, ce que vous ne voyez pas | `cout-kubernetes` | decision makers | drafted, to review |
+| 8 | J + 8 weeks | Mise à jour de Kubernetes : la méthode pour suivre trois versions par an | `mise-a-jour-kubernetes` | search + experience | drafted, to review (add field stories) |
+| 9 | J + 10 weeks | Les erreurs Kubernetes que je vois en production | `erreurs-kubernetes-production` | opinion | drafted, needs the author's cases |
 
 Rules:
 
@@ -96,15 +106,16 @@ Launch day (J), needs the author's decisions first (see open questions):
 
 ## Briefs
 
-Each brief gives what is needed to write the article. Headings of the outlines are in
+All nine articles are drafted in `content/drafts/<slug>.rst` (2026-12-18); built
+together from `content/fr/`, they pass `make check` with 0 errors and render without
+horizontal scroll at 390 px. Each brief gives what is needed to write the article. Headings of the outlines are in
 French, as in the article. Facts marked *verify* must be checked against the primary
 source before writing; `kubernetes.io` is not reachable from Claude's cloud sessions, its
 sources are on GitHub (`kubernetes/website`, `content/en/`).
 
 ### 1. Fin d'ingress-nginx : pourquoi et comment migrer vers Gateway API
 
-- **File**: `content/drafts/ingress-nginx-vers-gateway-api.rst` (complete draft,
-  `make check` passes when it is moved to `content/fr/`).
+- **File**: `content/drafts/ingress-nginx-vers-gateway-api.rst`.
 - **Main keyword**: gateway api (kubernetes). **Secondary**: ingress-nginx retrait /
   fin de support, migrer ingress vers gateway api, remplacer ingress-nginx, ingress2gateway.
 - **Reader**: ops/SRE and platform teams running ingress-nginx; CTOs for the security
@@ -262,7 +273,7 @@ sources are on GitHub (`kubernetes/website`, `content/en/`).
 - **LinkedIn hook**: « Kubernetes ne vous rend pas souverain. Il vous rend portable, à
   condition de le vouloir dès le départ. »
 
-### 7. Combien coûte vraiment Kubernetes ?
+### 7. Le vrai coût de Kubernetes : ce que vous payez, ce que vous ne voyez pas
 
 - **Main keyword**: coût kubernetes. **Secondary**: finops kubernetes, réduire coûts
   kubernetes, prix kubernetes managé.
@@ -282,7 +293,7 @@ sources are on GitHub (`kubernetes/website`, `content/en/`).
 - **LinkedIn hook**: « La facture de vos nœuds n'est que la partie visible du coût de
   Kubernetes. »
 
-### 8. Mettre à jour Kubernetes trois fois par an : la méthode
+### 8. Mise à jour de Kubernetes : la méthode pour suivre trois versions par an
 
 - **Main keyword**: mise à jour kubernetes. **Secondary**: upgrade kubernetes, montée de
   version kubernetes, api dépréciées kubernetes.

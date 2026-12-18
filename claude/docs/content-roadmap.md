@@ -22,14 +22,14 @@ by the author). Drafts stay in `content/drafts/` until the author has reviewed t
 | # | Date | Working title | Slug | Main keyword | Status |
 | - | ---- | ------------- | ---- | ------------ | ------ |
 | 1 | 2027-01-12 | Fin d'ingress-nginx : pourquoi et comment migrer vers Gateway API | `ingress-nginx-vers-gateway-api` | gateway api | draft `ingress-nginx-vers-gateway-api.rst`, to review |
-| 2 | 2027-01-26 | Vous n'avez peut-être pas besoin de Kubernetes | `avez-vous-besoin-de-kubernetes` | besoin de kubernetes | brief |
-| 3 | 2027-02-09 | De PodSecurityPolicy à Pod Security Admission : retour d'expérience | `pod-security-admission` | pod security admission | brief |
-| 4 | J | Nouveautés Kubernetes : ce qui a changé depuis la première édition | `nouveautes-kubernetes` | nouveautés kubernetes | brief |
-| 5 | J + 2 weeks | Platform engineering : votre plateforme Kubernetes est un produit | `platform-engineering-kubernetes` | platform engineering kubernetes | brief |
-| 6 | J + 4 weeks | Kubernetes et cloud souverain : des clusters portables face au Cloud Act | `kubernetes-cloud-souverain` | kubernetes cloud souverain | brief |
-| 7 | J + 6 weeks | Combien coûte vraiment Kubernetes ? | `cout-kubernetes` | coût kubernetes | brief |
-| 8 | J + 8 weeks | Mettre à jour Kubernetes trois fois par an : la méthode | `mise-a-jour-kubernetes` | mise à jour kubernetes | brief |
-| 9 | J + 10 weeks | Les erreurs Kubernetes que je vois en production | `erreurs-kubernetes-production` | erreurs kubernetes | brief |
+| 2 | 2027-01-26 | Vous n'avez peut-être pas besoin de Kubernetes | `avez-vous-besoin-de-kubernetes` | besoin de kubernetes | draft `avez-vous-besoin-de-kubernetes.rst`, to review |
+| 3 | 2027-02-09 | De PodSecurityPolicy à Pod Security Admission : retour d'expérience | `pod-security-admission` | pod security admission | draft `pod-security-admission.rst`, to review |
+| 4 | J | Nouveautés Kubernetes : ce qui a changé depuis la première édition | `nouveautes-kubernetes` | nouveautés kubernetes | draft `nouveautes-kubernetes.rst`, to review |
+| 5 | J + 2 weeks | Platform engineering : votre plateforme Kubernetes est un produit | `platform-engineering-kubernetes` | platform engineering kubernetes | draft `platform-engineering-kubernetes.rst`, to review |
+| 6 | J + 4 weeks | Kubernetes et cloud souverain : des clusters portables face au Cloud Act | `kubernetes-cloud-souverain` | kubernetes cloud souverain | draft `kubernetes-cloud-souverain.rst`, to review |
+| 7 | J + 6 weeks | Le vrai coût de Kubernetes : ce que vous payez, ce que vous ne voyez pas | `cout-kubernetes` | coût kubernetes | draft `cout-kubernetes.rst`, to review |
+| 8 | J + 8 weeks | Mise à jour de Kubernetes : la méthode pour suivre trois versions par an | `mise-a-jour-kubernetes` | mise à jour kubernetes | draft `mise-a-jour-kubernetes.rst`, to review |
+| 9 | J + 10 weeks | Les erreurs Kubernetes que je vois en production | `erreurs-kubernetes-production` | erreurs kubernetes | draft `erreurs-kubernetes-production.rst`, to review |
 
 If J is after 2027-02-23, articles 5, 6, 7… keep the two-week cadence before J and
 article 4 goes out on J.
