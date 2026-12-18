@@ -2,6 +2,23 @@
 
 Newest first. Add an entry when you make a structural decision.
 
+## 2026-12-18 — Article series for the second edition
+
+- Asked by the author: he is writing a second edition and wants to promote it as a new
+  edition with articles that make CTOs, technical decision makers and engineers react
+  and buy the book.
+- **Nine articles** chosen by the author out of twelve proposals, published every two
+  weeks on Tuesdays from 2027-01-12, around a launch article on the release day of
+  edition 2 (J). Dropped by the author: VMware to KubeVirt, AI/GPU workloads, Cyber
+  Resilience Act. Plan, briefs and promotion: `claude/docs/edition-2-articles.md`.
+- **Drafts stay in `content/drafts/`** until the author has reviewed them, even when
+  complete: they speak in his first person and must match his experience. They are
+  checked by building them temporarily from `content/fr/`.
+- **No claim about edition 2** until the author describes its contents: articles only
+  reuse what the site copy already says about the book.
+- The first article (ingress-nginx to Gateway API) is drafted; it reuses the
+  `logo-kubernetes.webp` illustration until the illustrator provides one.
+
 ## 2026-11-17 — The site styles the Sender forms
 
 - Asked by the author: the newsletter and contact forms looked foreign to the site

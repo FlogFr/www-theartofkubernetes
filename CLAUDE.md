@@ -79,4 +79,6 @@ scripts/make_images.py         image derivatives (never touches originals)
 - `claude/docs/seo.md`: SEO strategy, keywords, what is implemented, Search Console.
 - `claude/docs/i18n.md`: how to launch the English edition.
 - `claude/docs/content-roadmap.md`: planned articles and target keywords.
+- `claude/docs/edition-2-articles.md`: article series promoting the book's second edition
+  (briefs, publication schedule, promotion, open questions for the author).
 - `claude/docs/decisions.md`: log of design decisions (update it when you make one).

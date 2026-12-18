@@ -13,6 +13,27 @@ planned.
 | `/fr/edge-computing-avec-kubernetes` | edge computing kubernetes | 2024-08-14 | 2026-11-07 |
 | `/fr/operator-or-not-operator` | kubernetes operator | 2024-08-01 | 2026-11-07 |
 
+## Edition 2 series (planned)
+
+Articles promoting the second edition of the book. Briefs, promotion plan and open
+questions: `claude/docs/edition-2-articles.md`. J = release day of edition 2 (to be set
+by the author). Drafts stay in `content/drafts/` until the author has reviewed them.
+
+| # | Date | Working title | Slug | Main keyword | Status |
+| - | ---- | ------------- | ---- | ------------ | ------ |
+| 1 | 2027-01-12 | Fin d'ingress-nginx : pourquoi et comment migrer vers Gateway API | `ingress-nginx-vers-gateway-api` | gateway api | draft `ingress-nginx-vers-gateway-api.rst`, to review |
+| 2 | 2027-01-26 | Vous n'avez peut-être pas besoin de Kubernetes | `avez-vous-besoin-de-kubernetes` | besoin de kubernetes | brief |
+| 3 | 2027-02-09 | De PodSecurityPolicy à Pod Security Admission : retour d'expérience | `pod-security-admission` | pod security admission | brief |
+| 4 | J | Nouveautés Kubernetes : ce qui a changé depuis la première édition | `nouveautes-kubernetes` | nouveautés kubernetes | brief |
+| 5 | J + 2 weeks | Platform engineering : votre plateforme Kubernetes est un produit | `platform-engineering-kubernetes` | platform engineering kubernetes | brief |
+| 6 | J + 4 weeks | Kubernetes et cloud souverain : des clusters portables face au Cloud Act | `kubernetes-cloud-souverain` | kubernetes cloud souverain | brief |
+| 7 | J + 6 weeks | Combien coûte vraiment Kubernetes ? | `cout-kubernetes` | coût kubernetes | brief |
+| 8 | J + 8 weeks | Mettre à jour Kubernetes trois fois par an : la méthode | `mise-a-jour-kubernetes` | mise à jour kubernetes | brief |
+| 9 | J + 10 weeks | Les erreurs Kubernetes que je vois en production | `erreurs-kubernetes-production` | erreurs kubernetes | brief |
+
+If J is after 2027-02-23, articles 5, 6, 7… keep the two-week cadence before J and
+article 4 goes out on J.
+
 ## Ideas (stubs in `content/drafts/`)
 
 Ordered by estimated search demand in French. Suggested angle: the book's point of view
@@ -30,6 +51,12 @@ Ordered by estimated search demand in French. Suggested angle: the book's point 
 | `service-mesh-istio.rst` | Service mesh et Istio : en avez-vous vraiment besoin ? | istio kubernetes | multi-cluster |
 | `opa-gatekeeper.rst` | Sécuriser Kubernetes avec OPA Gatekeeper | opa gatekeeper | operator |
 | `k8s-lens.rst` | Lens : l'IDE pour piloter vos clusters Kubernetes | kubernetes lens | |
+
+Links with the edition 2 series: `opa-gatekeeper.rst` is the natural follow-up of
+article 3 (Kyverno, Gatekeeper or ValidatingAdmissionPolicy), `kubernetes-autoscaler.rst`
+complements article 7 (cost), `service-mesh-istio.rst` relates to article 1 (Gateway API
+also covers the mesh), `argocd-vs-flux.rst` and `helm-vs-kustomize.rst` to article 5
+(platform). Do not create two pages for the same intent.
 
 `kubernetes-autoscaler.rst` was published as an empty placeholder until 2026-11; it was
 moved to drafts (the URL `/fr/kubernetes-autoscaler` will be reused when it is written).
