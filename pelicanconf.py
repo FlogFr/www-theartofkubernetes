@@ -1,7 +1,7 @@
 """Pelican settings for theartofkubernetes.com.
 
 These are the base (development) settings. Production overrides live in
-publishconf.py. The architecture is documented in claude/docs/architecture.md.
+publishconf.py.
 """
 
 import re
@@ -37,7 +37,7 @@ PAGE_LANG_URL = PAGE_URL
 PAGE_LANG_SAVE_AS = PAGE_SAVE_AS
 
 # Articles live in content/<lang>/, pages in content/pages/<lang>/.
-# content/drafts/ holds article ideas and unfinished posts: never published.
+# A content/drafts/ folder, if any, is never published.
 ARTICLE_EXCLUDES = ["drafts"]
 DRAFT_SAVE_AS = ""
 DRAFT_LANG_SAVE_AS = ""
@@ -79,8 +79,7 @@ TRANSLATION_FEED_ATOM = None
 AUTHOR_FEED_ATOM = None
 AUTHOR_FEED_RSS = None
 
-# Raw HTML in reStructuredText is allowed, but prefer plain rst (see
-# claude/rules/content.md).
+# Raw HTML in reStructuredText is allowed, but prefer plain rst.
 FORMATTED_FIELDS = []
 DEFAULT_DATE_FORMAT = "%Y-%m-%d"
 
@@ -98,7 +97,7 @@ def _amazon_url(domain, asin):
 
 
 # One entry per language edition of the book. Templates read BOOKS[lang].
-# To announce the English edition, add an "en" entry (see claude/docs/i18n.md).
+# To announce the English edition, add an "en" entry.
 BOOKS = {
     "fr": {
         "title": "The Art of Kubernetes",
